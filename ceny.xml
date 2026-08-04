@@ -1,39 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <oferta_deweloperska wersja="1.0">
-
-    <deweloper>
-        <nazwa>HORYZONT FORM</nazwa>
-        <nip>5811984487</nip>
-        <regon>541449818</regon>
-    </deweloper>
-
-    <inwestycja>
-        <nazwa>Dankowo Liliowa</nazwa>
-        <miejscowosc>Dankowo</miejscowosc>
-
-        <lokale>
-
-            <lokal>
-                <id>DANKOWO_LILIOWA_L1</id>
-                <typ>dom_dwulokalowy</typ>
-                <powierzchnia_m2>125.00</powierzchnia_m2>
-                <cena_brutto>896000.00</cena_brutto>
-                <cena_m2>7168.00</cena_m2>
-                <status>dostepny</status>
-                <data_aktualizacji>2026-06-30</data_aktualizacji>
-            </lokal>
-
-            <lokal>
-                <id>DANKOWO_LILIOWA_L2</id>
-                <typ>dom_dwulokalowy</typ>
-                <powierzchnia_m2>125.00</powierzchnia_m2>
-                <cena_brutto>896000.00</cena_brutto>
-                <cena_m2>7168.00</cena_m2>
-                <status>dostepny</status>
-                <data_aktualizacji>2026-06-30</data_aktualizacji>
-            </lokal>
-
-        </lokale>
-    </inwestycja>
-
+  <deweloper>
+    <nazwa>HORYZONT FORM</nazwa>
+    <nip>5811984487</nip>
+    <regon>541449818</regon>
+  </deweloper>
+  <inwestycja>
+    <nazwa>Dankowo Liliowa</nazwa>
+    <miejscowosc>Dankowo</miejscowosc>
+    <lokale>
+      <lokal>
+        <id>DANKOWO_LILIOWA_L1</id>
+        <typ>dom_dwulokalowy</typ>
+        <powierzchnia_m2>125.00</powierzchnia_m2>
+        <cena_brutto>896000.00</cena_brutto>
+        <cena_m2>7168.00</cena_m2>
+        <status>dostepny</status>
+        <data_aktualizacji>2026-08-04</data_aktualizacji>
+      </lokal>
+      <lokal>
+        <id>DANKOWO_LILIOWA_L2</id>
+        <typ>dom_dwulokalowy</typ>
+        <powierzchnia_m2>125.00</powierzchnia_m2>
+        <cena_brutto>896000.00</cena_brutto>
+        <cena_m2>7168.00</cena_m2>
+        <status>dostepny</status>
+        <data_aktualizacji>2026-08-04</data_aktualizacji>
+      </lokal>
+    </lokale>
+  </inwestycja>
 </oferta_deweloperska>
